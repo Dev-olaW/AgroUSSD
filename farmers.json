@@ -34,5 +34,14 @@
         "farm_size": "899",
         "crops": "sd,jj,u",
         "pin": "1234"
+    },
+    {
+        "type": "farmer",
+        "name": "adebayo",
+        "phone": "987654321",
+        "location": "lag",
+        "farm_size": "7890",
+        "crops": "yam, beans, cocoa",
+        "pin": "4321"
     }
 ]

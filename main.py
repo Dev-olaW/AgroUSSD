@@ -36,7 +36,7 @@ def login_farmer():
     for data in farmers:
         if data['phone'] == phone and data['pin'] == pin:
             print(f"\nWelcome to AgroUSSD, {data['name']}!")
-            return Farmer.from_dict(data)
+            return Farmer
         
     print("Invalid phone number or PIN")
     return None
@@ -74,10 +74,10 @@ def farmer_menu(farmer):
     choice = input("Enter your choice(1/2): ")
     if choice == "1":
         print(f"\nName:{farmer.name}")
-        print(f"Phone: {farmer.phone}")
-        print(f"Location: {farmer.location}")
-        print(f"Farm Size: {farmer.farm_size}")
-        print(f"Crops: {farmer.crops}")
+        print(f"Phone: {Farmer.phone}")
+        print(f"Location: {Farmer.location}")
+        print(f"Farm Size: {Farmer.farm_size}")
+        print(f"Crops: {Farmer.crops}")
     elif choice == "2":
             print("Logging out")
 

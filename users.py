@@ -21,6 +21,7 @@ class Farmer(User):
         self.pin = pin
 
     # Convert the farmer object to a dictionary for saving to file
+
     def to_dict(self):
         return {
             "type": "farmer",
@@ -35,6 +36,7 @@ class Farmer(User):
 
 # Create a Farmer object from a saved dictionary (for login)
 @staticmethod
+
 def from_dict(data):
     return Farmer(
     
