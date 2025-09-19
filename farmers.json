@@ -1,0 +1,38 @@
+[
+    {
+        "type": "farmer",
+        "name": "Mahfuz",
+        "phone": "08075118642",
+        "location": "abeokuta",
+        "farm_size": "70",
+        "crops": "yam, cassava, corn, rice, beans",
+        "pin": "2710"
+    },
+    {
+        "type": "farmer",
+        "name": "mahfuz",
+        "phone": "08075118642",
+        "location": "abk",
+        "farm_size": "456",
+        "crops": "cya, ha,jsio,ias",
+        "pin": "2710"
+    },
+    {
+        "type": "farmer",
+        "name": "mahfuz",
+        "phone": "08075118642",
+        "location": "abk",
+        "farm_size": "678",
+        "crops": "ghhj,yu,kuj",
+        "pin": "2710"
+    },
+    {
+        "type": "farmer",
+        "name": "ola",
+        "phone": "123456789",
+        "location": "ihk",
+        "farm_size": "899",
+        "crops": "sd,jj,u",
+        "pin": "1234"
+    }
+]
